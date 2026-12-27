@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/images">
+        <file alias="logo">EACulator.png</file>
+    </qresource>
+    <qresource prefix="/icons">
+        <file alias="chevron-up">svg/chevron-up.svg</file>
+        <file alias="chevron-down">svg/chevron-down.svg</file>
+        <file alias="check">svg/check.svg</file>
+    </qresource>
+    <qresource prefix="/styles">
+        <file alias="style.qss">style.qss</file>
+    </qresource>
+</RCC>
